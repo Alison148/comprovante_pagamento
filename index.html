@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Comprovante de Pagamento – HelpTech Antunes</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>💳 Comprovante de Pagamento</h1>
+
+    <label>Nome do Cliente:</label>
+    <input id="nome" type="text" placeholder="Ex: João Silva">
+
+    <label>Valor Total (R$):</label>
+    <input id="valorTotal" type="number" placeholder="Ex: 150">
+
+    <label>Valor Pago Agora (R$):</label>
+    <input id="valorPago" type="number" placeholder="Ex: 50">
+
+    <label>Forma de Pagamento:</label>
+    <select id="forma">
+      <option>Dinheiro</option>
+      <option>Pix</option>
+      <option>Cartão</option>
+    </select>
+
+    <button onclick="gerarPDF()">Gerar Comprovante em PDF</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
